@@ -1,0 +1,4 @@
+/build/
+/daemon/target/
+# shared rules, symlink to ~/Documents/project-rules.md
+project-rules.md

@@ -1,0 +1,15 @@
+[Unit]
+Description=Galaxy Buds daemon
+Documentation=https://github.com/timschneeb/GalaxyBudsClient
+PartOf=graphical-session.target
+After=graphical-session.target bluetooth.target
+
+[Service]
+Type=dbus
+BusName=org.kde.GalaxyBuds
+ExecStart=@KDE_INSTALL_FULL_BINDIR@/galaxybudsd
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

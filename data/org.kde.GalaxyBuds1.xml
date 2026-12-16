@@ -1,0 +1,43 @@
+<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN" "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
+<node>
+  <interface name="org.kde.GalaxyBuds1">
+    <!--
+     "off", "anc", "ambient" or "adaptive", as listed in NoiseControlModes.
+     -->
+    <method name="SetNoiseControlMode">
+      <arg name="mode" type="s" direction="in"/>
+    </method>
+    <method name="SetEqualizerPreset">
+      <arg name="preset" type="i" direction="in"/>
+    </method>
+    <method name="SetAmbientVolume">
+      <arg name="volume" type="i" direction="in"/>
+    </method>
+    <!--
+     Makes both earbuds beep, or stops them.
+     -->
+    <method name="FindMyBuds">
+      <arg name="start" type="b" direction="in"/>
+    </method>
+    <property name="Address" type="s" access="read"/>
+    <property name="AmbientVolume" type="i" access="read"/>
+    <property name="AmbientVolumeMax" type="i" access="read"/>
+    <property name="BatteryCase" type="i" access="read"/>
+    <property name="BatteryLeft" type="i" access="read"/>
+    <property name="BatteryRight" type="i" access="read"/>
+    <property name="ChargingCase" type="b" access="read"/>
+    <property name="ChargingLeft" type="b" access="read"/>
+    <property name="ChargingRight" type="b" access="read"/>
+    <property name="Connected" type="b" access="read"/>
+    <property name="DeviceName" type="s" access="read"/>
+    <!--
+     0 = off, 1..=5 = Bass boost, Soft, Dynamic, Clear, Treble boost
+     -->
+    <property name="EqualizerPreset" type="i" access="read"/>
+    <property name="Model" type="s" access="read"/>
+    <property name="NoiseControlMode" type="s" access="read"/>
+    <property name="NoiseControlModes" type="as" access="read"/>
+    <property name="PlacementLeft" type="s" access="read"/>
+    <property name="PlacementRight" type="s" access="read"/>
+  </interface>
+</node>

@@ -1,0 +1,11 @@
+{
+    "KPlugin": {
+        "Name": "Galaxy Buds",
+        "Description": "Battery, noise control and sound for Samsung Galaxy Buds",
+        "Icon": "audio-headphones",
+        "FormFactors": ["desktop"]
+    },
+    "X-KDE-Keywords": "Galaxy Buds,Samsung,earbuds,headphones,noise cancelling,ANC,ambient sound,equalizer,battery,find my earbuds",
+    "X-KDE-System-Settings-Parent-Category": "hardware",
+    "X-KDE-Weight": 61
+}

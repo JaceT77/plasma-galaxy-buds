@@ -1,0 +1,3 @@
+- [ ]  get proper levels of noise cancelling. currently, not practical
+- [x] figure out if we can play uhq music with this laptop's hardware
+  - No. The buds accept UHQ (Samsung SSC, vendor 0x75/0x0103, UHQ v2 96 kHz/24-bit), but Linux has no tested SSC encoder (WillyBilly06/samsung-ssc-encoder exists, untested on Buds). Using SBC-XQ instead (best available; AAC needs a PipeWire rebuild and gains nothing). no

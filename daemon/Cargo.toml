@@ -1,0 +1,17 @@
+[package]
+name = "galaxybudsd"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Galaxy Buds daemon: talks to the earbuds over RFCOMM and serves org.kde.GalaxyBuds1 on the session bus"
+
+[dependencies]
+zbus = { version = "5", default-features = false, features = ["tokio"] }
+tokio = { version = "1", features = ["rt", "macros", "sync", "time", "net", "signal"] }
+libc = "0.2"
+log = "0.4"
+env_logger = "0.11"
+
+[profile.release]
+lto = true
+strip = true

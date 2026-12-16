@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=org.kde.GalaxyBuds
+Exec=@KDE_INSTALL_FULL_BINDIR@/galaxybudsd
+SystemdService=galaxybudsd.service
